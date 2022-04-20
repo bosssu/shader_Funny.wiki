@@ -2,6 +2,8 @@ This time I mainly use the shader to generate a funnel-shaped water whirlpool. T
 
 ![v2-6fb7b9f21b063609b809eb6db131a916_b](https://user-images.githubusercontent.com/20857441/164225056-80e6fd18-c6ef-44ca-aa1c-f9dffb44e16b.jpg)
 
+video link: https://youtu.be/d6nWrG0Osx0
+
 The main principle is to use the shader to offset the vertices of the mesh downwards according to the distance between the vertex and the center of the vortex. By twisting the vertices around the center of the vortex in the y-axis direction, we achieve our vortex effect this time. Of course, to achieve the effect of the above picture, some operations such as grabpass need to be added.
 
 I actually wrote three. One basic and two more complex.
