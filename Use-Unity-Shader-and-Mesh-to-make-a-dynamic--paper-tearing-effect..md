@@ -2,7 +2,7 @@ First, let's briefly introduce the principle:
 
 Mainly divided into two parts - mesh animation part and shader part:
 
-Mesh part : you can read my other article for detail : 
+Mesh part : you can read my other article for detail : https://github.com/bosssu/Imagination-and-creativity/wiki/Make-a-paper-airplane-with-Unity
 
 Shader part: The shader effect is mainly divided into two layers. The background layer is used to render the torn effect, and the foreground layer is used to render the part to be torn off. The key to controlling the content of the two-layer display is to use a Mask map.
 
